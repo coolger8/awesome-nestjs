@@ -3,7 +3,7 @@
   <p align="center">
     <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="200" alt="Nest Logo" /></a>
   </p>
-<h1>Awesome NestJS</h1>
+<h1>Awesome NestJS - Coolger8</h1>
 <p>A curated list of awesome things related to NestJS</p>
 
 <a href="#resources">Resources</a>
